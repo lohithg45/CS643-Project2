@@ -1,0 +1,1 @@
+{"class":"org.apache.spark.ml.feature.OneHotEncoderModel","timestamp":1796274935086,"sparkVersion":"4.1.2","uid":"OneHotEncoder_e30ac9bf3123","paramMap":{"dropLast":false,"inputCols":["building_index","day_index"],"outputCols":["building_vector","day_vector"]},"defaultParamMap":{"dropLast":true,"handleInvalid":"error","outputCol":"OneHotEncoder_e30ac9bf3123__output"}}
